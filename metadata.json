@@ -1,0 +1,5 @@
+{
+  "name": "Mazara CHT Manager",
+  "description": "A personal and business accounting management web application for tracking income/expenses, managing loans and investments, with a dashboard, charts, data backup/restore, and a recycle bin.",
+  "requestFramePermissions": []
+}
