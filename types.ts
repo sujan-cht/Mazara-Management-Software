@@ -5,7 +5,8 @@ export interface Expense {
   amount: number;
   category: string;
   source: string;
-  type: 'investment' | 'loan';
+  spentBy: string;
+  document?: string;
 }
 
 export interface Transaction {
@@ -15,6 +16,7 @@ export interface Transaction {
   source: string;
   amount: number;
   note: string;
+  document?: string;
 }
 
 export type TrashItem = (Expense | Transaction) & {

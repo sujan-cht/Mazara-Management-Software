@@ -10,13 +10,12 @@ interface TrashViewProps {
 }
 
 export const TrashView: React.FC<TrashViewProps> = ({ trash, handleRestore, handlePermanentDelete }) => (
-  <div className="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden animate-fade-in flex flex-col h-[calc(100vh-120px)] md:h-full relative">
-    <div className="p-4 border-b border-slate-100 flex justify-between items-center bg-rose-50">
-      <h3 className="font-bold text-rose-700 flex items-center gap-2"><Trash2 className="w-5 h-5" /> রিসাইকেল বিন (Trash)</h3>
-      <span className="text-xs text-rose-500 bg-rose-100 px-2 py-1 rounded-full">{trash.length} items</span>
+  <div className="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden animate-fade-in flex flex-col h-full relative">
+    <div className="p-4 border-b border-slate-100 flex justify-between items-center">
+        <h3 className="font-bold text-slate-700 text-base">ট্র্যাশ</h3>
+        <span className="text-sm font-medium text-rose-600 bg-rose-100 px-3 py-1 rounded-full">{trash.length} items</span>
     </div>
-
-    <div className="overflow-y-auto flex-grow pb-24">
+    <div className="overflow-y-auto flex-grow pb-20">
       <table className="w-full text-left text-sm relative">
         <thead className="bg-slate-50 text-slate-500 sticky top-0 z-10 shadow-sm">
           <tr>
@@ -57,7 +56,7 @@ export const TrashView: React.FC<TrashViewProps> = ({ trash, handleRestore, hand
       </table>
     </div>
     {trash.length > 0 && (
-      <div className="absolute bottom-[80px] md:bottom-0 left-0 right-0 p-4 bg-rose-50 text-rose-700 text-xs text-center border-t border-rose-100 flex items-center justify-center gap-2 z-20">
+      <div className="fixed bottom-0 left-0 right-0 md:left-64 p-4 bg-rose-50 text-rose-700 text-xs text-center border-t border-rose-100 flex items-center justify-center gap-2 z-20">
         <AlertTriangle className="w-4 h-4" /> ট্র্যাশ থেকে ডিলিট করলে তা আর ফেরত পাওয়া যাবে না।
       </div>
     )}
